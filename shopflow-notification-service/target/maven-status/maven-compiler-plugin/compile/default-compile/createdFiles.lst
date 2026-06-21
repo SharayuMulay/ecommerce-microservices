@@ -1,0 +1,3 @@
+com\shopflow\notification\NotificationServiceApplication.class
+com\shopflow\notification\service\EmailService.class
+com\shopflow\notification\service\NotificationEventListener.class

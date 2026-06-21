@@ -1,0 +1,32 @@
+server:
+  port: 8081
+spring:
+  application:
+    name: shopflow-user-service
+  datasource:
+    url: jdbc:mysql://localhost:3306/shopflow_users?useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true
+    username: shopflow
+    password: shopflow123
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: false
+  kafka:
+    bootstrap-servers: localhost:9092
+    producer:
+      key-serializer: org.apache.kafka.common.serialization.StringSerializer
+      value-serializer: org.springframework.kafka.support.serializer.JsonSerializer
+jwt:
+  secret: shopflow-super-secret-key-2024-minimum-256-bits-for-hs256
+  expiration: 86400000
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics,prometheus
+springdoc:
+  api-docs:
+    path: /v3/api-docs
+  swagger-ui:
+    path: /swagger-ui.html

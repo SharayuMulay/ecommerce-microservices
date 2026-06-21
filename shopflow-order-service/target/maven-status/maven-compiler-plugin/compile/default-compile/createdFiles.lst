@@ -1,0 +1,16 @@
+com\shopflow\order\model\CreateOrderRequest.class
+com\shopflow\order\model\Order$OrderStatus.class
+com\shopflow\order\OrderServiceApplication.class
+com\shopflow\order\outbox\OutboxEventRepository.class
+com\shopflow\order\outbox\OutboxEvent.class
+com\shopflow\order\repository\OrderRepository.class
+com\shopflow\order\controller\OrderController.class
+com\shopflow\order\model\OrderItem.class
+com\shopflow\order\model\Order$OrderBuilder.class
+com\shopflow\order\outbox\OutboxEvent$OutboxStatus.class
+com\shopflow\order\outbox\OutboxEvent$OutboxEventBuilder.class
+com\shopflow\order\model\OrderItem$OrderItemBuilder.class
+com\shopflow\order\model\CreateOrderRequest$OrderItemRequest.class
+com\shopflow\order\service\OrderService.class
+com\shopflow\order\model\Order.class
+com\shopflow\order\outbox\OutboxEventPublisher.class

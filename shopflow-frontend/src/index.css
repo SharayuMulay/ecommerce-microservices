@@ -1,0 +1,72 @@
+@import url('https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=Inter:wght@300;400;500;600&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --accent: #FF4D00;
+  --accent-soft: #FFF0EB;
+  --dark: #0A0A0A;
+  --surface: #F8F7F4;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: var(--surface);
+  color: var(--dark);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,h2,h3,.font-display { font-family: 'Syne', sans-serif; }
+
+@layer components {
+  .btn-primary {
+    @apply bg-orange-500 hover:bg-orange-600 active:scale-95 text-white font-semibold
+           py-3 px-6 rounded-xl transition-all duration-200 disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+  .btn-dark {
+    @apply bg-gray-900 hover:bg-gray-800 active:scale-95 text-white font-semibold
+           py-3 px-6 rounded-xl transition-all duration-200;
+  }
+  .btn-ghost {
+    @apply border-2 border-gray-900 hover:bg-gray-900 hover:text-white text-gray-900 font-semibold
+           py-3 px-6 rounded-xl transition-all duration-200;
+  }
+  .input-field {
+    @apply w-full px-4 py-3 bg-white border-2 border-gray-200 rounded-xl
+           focus:border-orange-400 focus:outline-none transition-all duration-200 font-medium;
+  }
+  .card-hover {
+    @apply transition-all duration-300 hover:-translate-y-1 hover:shadow-xl;
+  }
+  .badge {
+    @apply text-xs font-bold px-2.5 py-1 rounded-full;
+  }
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: #f1f1f1; }
+::-webkit-scrollbar-thumb { background: #d1d1d1; border-radius: 3px; }
+
+/* Animations */
+@keyframes fadeUp {
+  from { opacity:0; transform:translateY(20px); }
+  to   { opacity:1; transform:translateY(0); }
+}
+@keyframes shimmer {
+  0%   { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+.animate-fade-up { animation: fadeUp 0.5s ease forwards; }
+.skeleton {
+  background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+}
+
+/* Star rating */
+.star-filled { color: #F59E0B; }
+.star-empty  { color: #D1D5DB; }

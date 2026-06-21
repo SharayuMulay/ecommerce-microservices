@@ -1,0 +1,9 @@
+C:\projects\shopflow\shopflow-common\src\main\java\com\shopflow\common\events\OrderPlacedEvent.java
+C:\projects\shopflow\shopflow-common\src\main\java\com\shopflow\common\events\InventoryReservedEvent.java
+C:\projects\shopflow\shopflow-common\src\main\java\com\shopflow\common\events\OrderShippedEvent.java
+C:\projects\shopflow\shopflow-common\src\main\java\com\shopflow\common\exception\ShopFlowException.java
+C:\projects\shopflow\shopflow-common\src\main\java\com\shopflow\common\dto\PageResponse.java
+C:\projects\shopflow\shopflow-common\src\main\java\com\shopflow\common\events\UserRegisteredEvent.java
+C:\projects\shopflow\shopflow-common\src\main\java\com\shopflow\common\dto\ApiResponse.java
+C:\projects\shopflow\shopflow-common\src\main\java\com\shopflow\common\events\KafkaTopics.java
+C:\projects\shopflow\shopflow-common\src\main\java\com\shopflow\common\events\PaymentProcessedEvent.java

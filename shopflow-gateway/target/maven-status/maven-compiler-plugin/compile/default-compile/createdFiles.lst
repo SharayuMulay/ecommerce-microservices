@@ -1,0 +1,3 @@
+com\shopflow\gateway\filter\AuthenticationFilter$Config.class
+com\shopflow\gateway\filter\AuthenticationFilter.class
+com\shopflow\gateway\GatewayApplication.class

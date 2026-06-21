@@ -1,0 +1,10 @@
+com\shopflow\product\model\Product$ProductStatus.class
+com\shopflow\product\repository\ProductRepository.class
+com\shopflow\product\model\Product.class
+com\shopflow\product\model\Product$ProductBuilder.class
+com\shopflow\product\service\ProductService.class
+com\shopflow\product\ProductServiceApplication.class
+com\shopflow\product\model\Category$CategoryBuilder.class
+com\shopflow\product\repository\CategoryRepository.class
+com\shopflow\product\controller\ProductController.class
+com\shopflow\product\model\Category.class

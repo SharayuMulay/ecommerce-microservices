@@ -1,0 +1,10 @@
+C:\projects\shopflow\shopflow-order-service\src\main\java\com\shopflow\order\service\OrderService.java
+C:\projects\shopflow\shopflow-order-service\src\main\java\com\shopflow\order\repository\OrderRepository.java
+C:\projects\shopflow\shopflow-order-service\src\main\java\com\shopflow\order\controller\OrderController.java
+C:\projects\shopflow\shopflow-order-service\src\main\java\com\shopflow\order\model\OrderItem.java
+C:\projects\shopflow\shopflow-order-service\src\main\java\com\shopflow\order\outbox\OutboxEventPublisher.java
+C:\projects\shopflow\shopflow-order-service\src\main\java\com\shopflow\order\outbox\OutboxEventRepository.java
+C:\projects\shopflow\shopflow-order-service\src\main\java\com\shopflow\order\outbox\OutboxEvent.java
+C:\projects\shopflow\shopflow-order-service\src\main\java\com\shopflow\order\model\CreateOrderRequest.java
+C:\projects\shopflow\shopflow-order-service\src\main\java\com\shopflow\order\model\Order.java
+C:\projects\shopflow\shopflow-order-service\src\main\java\com\shopflow\order\OrderServiceApplication.java

@@ -1,0 +1,14 @@
+C:\projects\shopflow\shopflow-user-service\src\main\java\com\shopflow\user\model\AuthRequest.java
+C:\projects\shopflow\shopflow-user-service\src\main\java\com\shopflow\user\model\RegisterRequest.java
+C:\projects\shopflow\shopflow-user-service\src\main\java\com\shopflow\user\model\AuthResponse.java
+C:\projects\shopflow\shopflow-user-service\src\main\java\com\shopflow\user\model\User.java
+C:\projects\shopflow\shopflow-user-service\src\main\java\com\shopflow\user\config\SecurityConfig.java
+C:\projects\shopflow\shopflow-user-service\src\main\java\com\shopflow\user\model\RefreshToken.java
+C:\projects\shopflow\shopflow-user-service\src\main\java\com\shopflow\user\config\KafkaConfig.java
+C:\projects\shopflow\shopflow-user-service\src\main\java\com\shopflow\user\security\UserDetailsServiceImpl.java
+C:\projects\shopflow\shopflow-user-service\src\main\java\com\shopflow\user\service\AuthService.java
+C:\projects\shopflow\shopflow-user-service\src\main\java\com\shopflow\user\UserServiceApplication.java
+C:\projects\shopflow\shopflow-user-service\src\main\java\com\shopflow\user\controller\AuthController.java
+C:\projects\shopflow\shopflow-user-service\src\main\java\com\shopflow\user\repository\UserRepository.java
+C:\projects\shopflow\shopflow-user-service\src\main\java\com\shopflow\user\security\JwtService.java
+C:\projects\shopflow\shopflow-user-service\src\main\java\com\shopflow\user\repository\RefreshTokenRepository.java
